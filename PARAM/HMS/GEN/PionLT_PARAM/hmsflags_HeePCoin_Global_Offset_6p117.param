@@ -19,8 +19,10 @@
 ;  hphi_offset = 0.
 ;
   hdelta_offset = 0.       ; (%)   hdelta_tar = hdelta_tar + hdelta_offset
-  htheta_offset = 6.4761385e-4  ; (rad) hyp_tar = hyp_tar + htheta_offset
-  hphi_offset   = 5.81654738e-4 ; (rad) hxp_tar = hxp_tar + hphi_offset
+  htheta_offset = 5.3299989247366630e-04 ; (rad) hyp_tar constant - NPS
+  hphi_offset = 1.6898981513098635e-03 ; (rad) hxp_tar constant - NPS
+;  htheta_offset = 6.4761385e-4  ; (rad) hyp_tar = hyp_tar + htheta_offset
+;  hphi_offset   = 5.81654738e-4 ; (rad) hxp_tar = hxp_tar + hphi_offset
 ;
 
 ;saturation correction flag

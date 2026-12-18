@@ -20,7 +20,8 @@
 ;
   hdelta_offset = 0.       ; (%)   hdelta_tar = hdelta_tar + hdelta_offset
   htheta_offset = 4.53977455e-4  ; (rad) hyp_tar = hyp_tar + htheta_offset
-  hphi_offset   = 6.60916405e-4 ; (rad) hxp_tar = hxp_tar + hphi_offset
+  hphi_offset = 1.5452061252705057e-03 ; (rad) hxp_tar constant - NPS
+;  hphi_offset   = 6.60916405e-4 ; (rad) hxp_tar = hxp_tar + hphi_offset
 ;
 ;saturation correction flag
 ;  hsatcorr = 2000 ; 

@@ -32,12 +32,13 @@
 
 ;ppcentral_offset = 0.0
 ppcentral_offset = -0.45
-;ppcentral_offset = -0.17
+;ppcentral_offset = -0.0707
 
 ;; SHMS Central Angle (Theta) Offset (Pion-LT Data) - (Applied in rad unit)
 
 ;pthetacentral_offset = 0.0
 pthetacentral_offset = +0.0014
+;pthetacentral_offset = -0.00314
 
 ;; SHMS Out-of-Plane (Phi) Offset (Pion-LT Data) - (Applied in rad unit)
 
